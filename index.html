@@ -1086,5 +1086,10 @@
   /* botão de compra ligado ao checkout da Cakto */
 })();
 </script>
+<script>
+/* abre sempre no topo, mesmo se o link vier com #oferta */
+if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+window.scrollTo(0, 0);
+</script>
 </body>
 </html>
