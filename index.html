@@ -748,6 +748,12 @@
   .logos-label{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#86868b}
   .logos-row{display:flex;justify-content:center;align-items:center;gap:44px;flex-wrap:wrap;margin-top:22px}
   .logo-item{display:inline-flex;align-items:center;gap:10px;font-size:19px;font-weight:600;color:#1d1d1f;letter-spacing:-.02em}
+
+  .logo-item svg{animation:logoFloat 3.6s ease-in-out infinite}
+  .logo-item:nth-child(2) svg{animation-delay:1.2s}
+  .logo-item:nth-child(3) svg{animation-delay:2.4s}
+  @keyframes logoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  @media(prefers-reduced-motion:reduce){.logo-item svg{animation:none}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
