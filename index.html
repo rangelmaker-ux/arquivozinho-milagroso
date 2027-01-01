@@ -622,9 +622,9 @@ src="https://www.facebook.com/tr?id=30333680879549859&ev=PageView&noscript=1"
     <div class="wrap">
       <span class="badge"><span class="dot"></span> Motion + animação para o Claude Code</span>
       <h1><span class="line"><span class="line-in">Um arquivozinho.</span></span><span class="line"><span class="line-in"><span class="serif">Seis</span> jeitos de</span></span><span class="line"><span class="line-in">fazer vídeo.</span></span></h1>
-      <p class="sub">Tu descreve a ideia em português e o Arquivozinho monta <b>roteiro, cena, legenda palavra por palavra, som e render</b> — sem abrir editor, sem montar peça por peça.</p>
+      <p class="sub">Pra quem vende produto, cria conteúdo ou atende cliente: tu descreve a ideia em português e o Arquivozinho monta <b>roteiro, cena, legenda palavra por palavra, som e render</b> — sem abrir editor, sem montar peça por peça.</p>
       <div class="cta-row">
-        <a class="btn" href="#oferta">Quero o Arquivozinho</a>
+        <a class="btn buy-link" href="https://pay.cakto.com.br/isjke37_1592639">Quero o Arquivozinho</a>
         <div class="micro"><b>Pagamento único</b> · 7 dias de garantia · Windows e Mac</div>
       </div>
       <div class="caption-demo" aria-hidden="true"><span class="cd-play">▶</span><span class="w" style="--i:0">roteiro</span><span class="w" style="--i:1">cena</span><span class="w" style="--i:2">legenda</span><span class="w" style="--i:3">som</span><span class="w" style="--i:4">render</span></div>
@@ -737,6 +737,12 @@ src="https://www.facebook.com/tr?id=30333680879549859&ev=PageView&noscript=1"
   </section>
 
   <!-- PROBLEMA X SOLUÇÃO -->
+  <section style="padding-top:0">
+    <div class="wrap" style="text-align:center">
+      <a class="btn buy-link" href="https://pay.cakto.com.br/isjke37_1592639">Quero fazer vídeo assim também</a>
+      <div class="cta-note">Pagamento único · 7 dias de garantia · download imediato</div>
+    </div>
+  </section>
   <section>
     <div class="wrap">
       <div class="kicker reveal">Tu conhece essa cena</div>
@@ -869,7 +875,7 @@ src="https://www.facebook.com/tr?id=30333680879549859&ev=PageView&noscript=1"
             </ul>
           </div>
 
-          <a class="btn" id="buyBtn" href="https://pay.cakto.com.br/isjke37_1592639">Quero o Arquivozinho</a>
+          <a class="btn buy-link" id="buyBtn" class="btn buy-link" href="https://pay.cakto.com.br/isjke37_1592639">Quero o Arquivozinho</a>
           <div class="micro">Pagamento único · Download do ZIP · <b>7 dias de garantia</b></div>
 
           <div class="guarantee">
@@ -921,6 +927,14 @@ src="https://www.facebook.com/tr?id=30333680879549859&ev=PageView&noscript=1"
           <div class="faq-body">Tu tem <b>7 dias de garantia</b>. Testa de verdade, pede teus vídeos, e se não fizer sentido pra ti, pede o reembolso dentro do prazo.</div>
         </details>
         <details class="reveal">
+          <summary>Preciso saber programar ou editar vídeo?<span class="plus">+</span></summary>
+          <div class="faq-body">Não. Tu descreve o vídeo <b>em português, do teu jeito</b>, e o Arquivozinho monta roteiro, cena, legenda, som e render. Se tu sabe pedir, tu sabe usar.</div>
+        </details>
+        <details class="reveal">
+          <summary>Como recebo depois de pagar?<span class="plus">+</span></summary>
+          <div class="faq-body">Na hora. Pagou no <b>Pix ou cartão</b>, o download do ZIP libera na tua área de membros, junto com o vídeo de boas-vindas e o guia em português.</div>
+        </details>
+        <details class="reveal">
           <summary>Por que “primeiro lote”?<span class="plus">+</span></summary>
           <div class="faq-body">Porque ele não vai ficar disponível pra todo mundo pra sempre. <b>Quando o primeiro lote fechar, sai do ar</b> — quem pegou, pegou.</div>
         </details>
@@ -933,7 +947,7 @@ src="https://www.facebook.com/tr?id=30333680879549859&ev=PageView&noscript=1"
     <div class="wrap">
       <h2 class="reveal">Tu já viu o que um <span class="serif">arquivozinho</span> faz.</h2>
       <p class="reveal">Seis estilos, um pedido em português e o vídeo sai montado. Pagamento único, uma vez só — enquanto o primeiro lote estiver no ar.</p>
-      <a class="btn reveal" href="#oferta">Quero o meu</a>
+      <a class="btn reveal buy-link" href="https://pay.cakto.com.br/isjke37_1592639">Quero o meu</a>
     </div>
   </div>
 </main>
@@ -947,7 +961,7 @@ src="https://www.facebook.com/tr?id=30333680879549859&ev=PageView&noscript=1"
 
 <div class="stickybar" id="stickybar">
   <div class="st-text">Arquivozinho Milagroso<small>1º lote · pagamento único</small></div>
-  <a href="#oferta">Quero o meu</a>
+  <a href="https://pay.cakto.com.br/isjke37_1592639">Quero o meu</a>
 </div>
 
 
@@ -1102,7 +1116,7 @@ src="https://www.facebook.com/tr?id=30333680879549859&ev=PageView&noscript=1"
   }
 
   /* botão de compra ligado ao checkout da Cakto */
-  document.getElementById('buyBtn')?.addEventListener('click',()=>{ if(window.fbq) fbq('track','InitiateCheckout'); });
+  document.querySelectorAll('.buy-link').forEach(b=>b.addEventListener('click',()=>{ if(window.fbq) fbq('track','InitiateCheckout'); }));
 })();
 </script>
 <script>
